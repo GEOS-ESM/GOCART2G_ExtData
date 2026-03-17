@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- ExtData YAML files migrated from `GOCART` repo.
+- CMake lists in `OPS/` and `AMIP/` directories to install the YAML files appropriately to `etc/` and `etc/AMIP/`.
 
 ### Changed
 
