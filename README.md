@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the ExtData (External Data) configuration YAML files for the **GOCART2G** (Goddard Chemistry Aerosol Radiation and Transport, 2nd Generation) model components. 
+This repository contains the ExtData (External Data) configuration YAML files for the **GOCART2G** (Goddard Chemistry Aerosol Radiation and Transport, 2nd Generation) model components.
 
 These configuration files define the file paths, variables, and properties for external emissions, climatologies, and other data dependencies required by the various GOCART aerosol subcomponents within the GEOS modeling system.
 
@@ -24,7 +24,7 @@ The YAML configurations are organized by experiment type:
 
 ## Installation
 
-This repository utilizes CMake to install the configurations alongside the GEOS model build. During the `make install` phase, the YAML files are distributed as follows:
+This repository utilizes CMake to install the configurations alongside the GEOS model build. During the `install` phase, the YAML files are distributed as follows:
 
 - Files in `OPS/` are installed to `<install_prefix>/etc/`
 - Files in `AMIP/` are installed to `<install_prefix>/etc/AMIP/`
