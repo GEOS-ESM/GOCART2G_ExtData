@@ -8,8 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- ExtData YAML files migrated from `GOCART` repo.
-- CMake lists in `OPS/` and `AMIP/` directories to install the YAML files appropriately to `etc/` and `etc/AMIP/`.
+
+- GOCART2G ExtData YAML files migrated from `GOCART` repo.
+  - Unlike GOCART2G, the files are not separated by species but by emissions type (`OPS` and `AMIP`).
 
 ### Changed
 
