@@ -5,5 +5,6 @@ set(yaml_files
   NI2G_GridComp_ExtData.yaml
   SS2G_GridComp_ExtData.yaml
   SU2G_GridComp_ExtData.yaml
+  ACHEM_ExtData.yaml
 )
 install(FILES ${yaml_files} DESTINATION etc/AMIP)
