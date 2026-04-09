@@ -1,5 +1,9 @@
 # AMIP files go into install/etc/AMIP
-file(GLOB yaml_files CONFIGURE_DEPENDS *.yaml)
-if (yaml_files)
-  install(FILES ${yaml_files} DESTINATION etc/AMIP)
-endif()
+set(yaml_files
+  CA2G_GridComp_ExtData.yaml
+  DU2G_GridComp_ExtData.yaml
+  NI2G_GridComp_ExtData.yaml
+  SS2G_GridComp_ExtData.yaml
+  SU2G_GridComp_ExtData.yaml
+)
+install(FILES ${yaml_files} DESTINATION etc/AMIP)
