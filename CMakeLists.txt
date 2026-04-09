@@ -1,10 +1,12 @@
-esma_set_this()
+# OPS files go into install/etc
+set(yaml_files
+  CA2G_GridComp_ExtData.yaml
+  DU2G_GridComp_ExtData.yaml
+  NI2G_GridComp_ExtData.yaml
+  SS2G_GridComp_ExtData.yaml
+  SU2G_GridComp_ExtData.yaml
+  ACHEM_ExtData.yaml
+)
+install(FILES ${yaml_files} DESTINATION etc)
 
-set (alldirs
-  )
-
-esma_add_library (${this}
-  SRCS 
-  SUBCOMPONENTS ${alldirs}
-  DEPENDENCIES MAPL esmf)
-
+add_subdirectory(AMIP)
